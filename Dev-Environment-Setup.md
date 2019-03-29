@@ -20,3 +20,5 @@ npm link ../markdown-it-music
 # Start the dev server
 npm start
 ```
+
+GitHub rate limits API requests. You can bypass this by using a personal GitHub generated API access token. For further details, see [link](https://github.com/music-markdown/music-markdown/pull/50#issue-259797663).
